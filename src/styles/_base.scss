@@ -1,0 +1,94 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: $font-main;
+  font-size: 16px;
+  line-height: 1.55;
+  color: $color-text;
+  background: $color-bg;
+  // прокручується тільки блок контенту, а не вся сторінка
+  overflow: hidden;
+}
+
+h1,
+h2,
+h3 {
+  font-family: $font-heading;
+  color: $color-dark;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 28px;
+  margin: 0 0 12px;
+}
+
+h2 {
+  font-size: 21px;
+  margin: 32px 0 14px;
+}
+
+h3 {
+  font-size: 17px;
+  margin: 0 0 8px;
+}
+
+a {
+  color: $color-primary;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  @include focus-ring;
+}
+
+.muted {
+  color: $color-muted;
+}
+
+.page-lead {
+  color: $color-muted;
+  margin: 0 0 20px;
+  max-width: 760px;
+}
+
+@include respond($bp-mobile) {
+  h1 {
+    font-size: 23px;
+  }
+
+  h2 {
+    font-size: 19px;
+  }
+}
