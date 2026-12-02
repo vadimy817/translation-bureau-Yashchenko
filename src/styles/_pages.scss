@@ -1,0 +1,513 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.section {
+  margin-top: 36px;
+}
+
+.section__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+
+  h2 {
+    margin: 32px 0 14px;
+  }
+}
+
+// ---------- Головна ----------
+.intro {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 32px;
+  align-items: center;
+
+  @include respond($bp-desktop) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.intro__text p {
+  margin: 0 0 20px;
+  font-size: 17px;
+  max-width: 640px;
+}
+
+.intro__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.stats {
+  @include reset-list;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.stats__item {
+  @include card;
+  padding: 16px;
+  border-left: 4px solid $color-accent;
+
+  strong {
+    display: block;
+    font-family: $font-heading;
+    font-size: 24px;
+    color: $color-dark;
+  }
+
+  span {
+    font-size: 14px;
+    color: $color-muted;
+  }
+}
+
+.steps {
+  @include reset-list;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+
+  @include respond($bp-desktop) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include respond($bp-mobile) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.steps__item {
+  @include card;
+  padding: 18px;
+
+  p {
+    margin: 0;
+    font-size: 14.5px;
+    color: $color-muted;
+  }
+}
+
+.steps__number {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin-bottom: 10px;
+  border-radius: 50%;
+  background: $color-dark;
+  color: #fff;
+  font-weight: 700;
+}
+
+// ---------- Про нас ----------
+.about__intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: start;
+
+  p {
+    margin: 0 0 14px;
+  }
+
+  @include respond($bp-tablet) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.about__image {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: $radius;
+}
+
+.advantages {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.advantages__item {
+  @include card;
+  padding: 18px;
+
+  p {
+    margin: 0;
+    font-size: 14.5px;
+    color: $color-muted;
+  }
+}
+
+.check-list {
+  @include reset-list;
+
+  li {
+    position: relative;
+    padding: 4px 0 4px 26px;
+
+    &::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: $color-success;
+      font-weight: 700;
+    }
+  }
+}
+
+// ---------- Команда ----------
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 16px;
+}
+
+.team-card {
+  @include card;
+  padding: 20px;
+  text-align: center;
+
+  .avatar {
+    margin-bottom: 12px;
+  }
+
+  h3 {
+    margin-bottom: 2px;
+  }
+}
+
+.team-card__role {
+  margin: 0 0 8px;
+  color: $color-primary;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.team-card__about {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+
+.team-card__meta {
+  margin: 0;
+  font-size: 13px;
+  color: $color-muted;
+}
+
+// ---------- Галерея: всі плитки 300×300 незалежно від розміру оригіналу ----------
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 300px);
+  justify-content: center;
+  gap: 16px;
+
+  @include respond(360px) {
+    grid-template-columns: 100%;
+  }
+}
+
+.gallery__item {
+  @include reset-button;
+  position: relative;
+  width: 300px;
+  max-width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 6px;
+  background: $color-border;
+
+  &:hover .gallery__image {
+    transform: scale(1.05);
+  }
+
+  &:hover .gallery__title,
+  &:focus-visible .gallery__title {
+    opacity: 1;
+  }
+}
+
+.gallery__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.gallery__title {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 24px 12px 10px;
+  background: linear-gradient(transparent, rgba(#000, 0.7));
+  color: #fff;
+  font-size: 14px;
+  text-align: left;
+  opacity: 0;
+  transition: opacity 0.2s;
+
+  @media (hover: none) {
+    opacity: 1;
+  }
+}
+
+// ---------- Деталі послуги ----------
+.service-details {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 28px;
+  align-items: start;
+
+  @include respond($bp-desktop) {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    margin-top: 10px;
+  }
+}
+
+.service-details__rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: $color-muted;
+  font-size: 14px;
+}
+
+.service-details__description {
+  font-size: 17px;
+}
+
+.service-details__reviews {
+  grid-column: 1 / -1;
+
+  h2 {
+    margin-top: 0;
+  }
+}
+
+.lang-list {
+  @include reset-list;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  li {
+    padding: 4px 12px;
+    border-radius: 4px;
+    background: $color-surface;
+    border: 1px solid $color-border;
+    font-size: 14px;
+  }
+}
+
+.order-box {
+  @include card;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+
+  h3 {
+    margin-top: 0;
+  }
+
+  .share {
+    margin-top: 16px;
+  }
+}
+
+.order-box__price {
+  margin-bottom: 12px;
+  font-family: $font-heading;
+  font-size: 26px;
+  font-weight: 700;
+  color: $color-dark;
+
+  span {
+    font-family: $font-main;
+    font-size: 14px;
+    font-weight: 400;
+    color: $color-muted;
+  }
+}
+
+.order-box__info {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 14px;
+  margin: 0 0 16px;
+  font-size: 14.5px;
+
+  dt {
+    color: $color-muted;
+  }
+
+  dd {
+    margin: 0;
+  }
+}
+
+// ---------- Замовлення ----------
+.booking {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 24px;
+  align-items: start;
+
+  @include respond($bp-desktop) {
+    grid-template-columns: 1fr;
+
+    .booking__summary {
+      position: static;
+      order: -1;
+    }
+  }
+}
+
+.success-box {
+  @include card;
+  max-width: 640px;
+  padding: 28px;
+  border-top: 4px solid $color-success;
+
+  h2 {
+    margin-top: 0;
+  }
+}
+
+// ---------- Відгуки ----------
+.rating-summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+
+  strong {
+    font-family: $font-heading;
+    font-size: 30px;
+    color: $color-dark;
+  }
+
+  span:last-child {
+    color: $color-muted;
+  }
+}
+
+.reviews-grid--two {
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+
+  @include respond($bp-mobile) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.review-form {
+  max-width: 640px;
+  margin-top: 12px;
+}
+
+// ---------- Контакти ----------
+.contacts__grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 24px;
+
+  @include respond($bp-tablet) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.contacts__info dl {
+  margin: 0 0 12px;
+
+  dt {
+    font-weight: 600;
+    font-size: 13px;
+    color: $color-muted;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+
+  dd {
+    margin: 0 0 14px;
+  }
+}
+
+.contacts__map {
+  iframe {
+    display: block;
+    width: 100%;
+    height: 360px;
+    border: 1px solid $color-border;
+    border-radius: $radius;
+  }
+
+  a {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 14px;
+  }
+}
+
+.contacts__form {
+  max-width: 720px;
+}
+
+// ---------- Вхід / реєстрація / профіль ----------
+.auth {
+  display: flex;
+  justify-content: center;
+  padding-top: 12px;
+}
+
+.auth__form {
+  width: 100%;
+  max-width: 420px;
+
+  h1 {
+    margin: 0;
+  }
+}
+
+.auth__switch {
+  margin: 0;
+  text-align: center;
+  font-size: 14.5px;
+}
+
+.profile__card {
+  @include card;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px;
+
+  h1 {
+    margin: 0 0 2px;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+.not-found {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.not-found__code {
+  display: block;
+  font-family: $font-heading;
+  font-size: 80px;
+  font-weight: 700;
+  line-height: 1;
+  color: $color-border;
+}
