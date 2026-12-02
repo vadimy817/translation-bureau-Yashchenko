@@ -1,0 +1,78 @@
+[
+  {
+    "title": "Письмовий переклад",
+    "link": "/services?category=written",
+    "children": [
+      {
+        "title": "Особисті документи",
+        "children": [
+          { "title": "Паспорт", "link": "/services/1" },
+          { "title": "Диплом", "link": "/services/2" },
+          { "title": "Свідоцтва РАЦС", "link": "/services/3" },
+          { "title": "Посвідчення водія", "link": "/services/12" }
+        ]
+      },
+      { "title": "Юридичний", "link": "/services/7" },
+      { "title": "Технічний", "link": "/services/5" },
+      { "title": "Медичний", "link": "/services/6" },
+      { "title": "Фінансовий", "link": "/services/8" }
+    ]
+  },
+  {
+    "title": "Усний переклад",
+    "link": "/services?category=oral",
+    "children": [
+      { "title": "Послідовний", "link": "/services/13" },
+      { "title": "Синхронний", "link": "/services/14" },
+      { "title": "Онлайн-переклад", "link": "/services/15" }
+    ]
+  },
+  {
+    "title": "Нотаріальні послуги",
+    "link": "/services?category=notary",
+    "children": [
+      { "title": "Нотаріальне засвідчення", "link": "/services/17" },
+      { "title": "Апостиль", "link": "/services/18" },
+      { "title": "Консульська легалізація", "link": "/services/19" }
+    ]
+  },
+  {
+    "title": "Локалізація",
+    "link": "/services?category=localization",
+    "children": [
+      { "title": "Сайти", "link": "/services/22" },
+      { "title": "Мобільні застосунки", "link": "/services/23" },
+      { "title": "Відео та субтитри", "link": "/services/25" }
+    ]
+  },
+  {
+    "title": "Редагування",
+    "link": "/services?category=editing"
+  },
+  {
+    "title": "Мови",
+    "children": [
+      {
+        "title": "Європейські",
+        "children": [
+          { "title": "Англійська", "link": "/services?lang=en" },
+          { "title": "Німецька", "link": "/services?lang=de" },
+          { "title": "Польська", "link": "/services?lang=pl" },
+          { "title": "Французька", "link": "/services?lang=fr" },
+          { "title": "Іспанська", "link": "/services?lang=es" },
+          { "title": "Італійська", "link": "/services?lang=it" },
+          { "title": "Чеська", "link": "/services?lang=cs" }
+        ]
+      },
+      {
+        "title": "Азійські",
+        "children": [
+          { "title": "Китайська", "link": "/services?lang=zh" },
+          { "title": "Японська", "link": "/services?lang=ja" },
+          { "title": "Турецька", "link": "/services?lang=tr" },
+          { "title": "Арабська", "link": "/services?lang=ar" }
+        ]
+      }
+    ]
+  }
+]
