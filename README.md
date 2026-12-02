@@ -62,11 +62,7 @@ src/styles/           SCSS
 ## Вхід через Google
 
 1. Створити OAuth Client ID у [Google Cloud Console](https://console.cloud.google.com/apis/credentials) (тип «Web application»).
-2. В «Authorized JavaScript origins» додати `http://localhost:5173` та адресу сайту на GitHub Pages.
+2. В «Authorized JavaScript origins» додати `http://localhost:5173`.
 3. Скопіювати `.env.example` в `.env` і вписати ключ у `VITE_GOOGLE_CLIENT_ID`.
 
 Без ключа кнопка Google не показується, звичайна реєстрація працює.
-
-## Публікація на GitHub Pages
-
-У репозиторії є workflow `.github/workflows/deploy.yml`. У налаштуваннях репозиторію: **Settings → Pages → Source: GitHub Actions**. Після кожного push у `main` сайт збирається і публікується автоматично.
