@@ -1,3 +1,4 @@
+// Кнопки «Поділитися» у Facebook, Telegram, X, LinkedIn і «Копіювати посилання»
 import { useState } from 'react';
 
 function ShareButtons({ title = 'Бюро перекладів «Лінгва Плюс»' }) {

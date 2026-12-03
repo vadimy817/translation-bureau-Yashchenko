@@ -1,3 +1,4 @@
+// вступ з кнопками, статистика, 3 найпопулярніші послуги, кроки «Як ми працюємо», 3 останні відгуки, «Поділитися»
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../api/api';

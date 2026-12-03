@@ -1,4 +1,5 @@
-export const ITEMS_PER_PAGE = 9; // вимога: не більше 10 елементів на сторінку
+// файл налаштувань і довідників, значення, які використовуються в кількох місцях сайту
+export const ITEMS_PER_PAGE = 8;
 export const REVIEWS_PER_PAGE = 6;
 export const URGENT_COEFFICIENT = 1.5;
 

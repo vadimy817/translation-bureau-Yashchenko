@@ -1,3 +1,5 @@
+// Головне горизонтальне меню з вертикальними роздільниками і підменю «Про бюро» та «Послуги». 
+// Пункти описані масивом MENU, підпункти послуг будуються з CATEGORIES
 import { Link, NavLink } from 'react-router-dom';
 import { CATEGORIES } from '../../constants';
 

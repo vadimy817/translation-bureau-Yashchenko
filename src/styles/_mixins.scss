@@ -1,3 +1,5 @@
+// Міксини: respond (медіазапит), card (вигляд картки), reset-list (прибрати маркери списку), 
+// reset-button (прибрати стандартний вигляд кнопки), focus-ring (рамка фокусу для клавіатури)
 @use 'variables' as *;
 
 @mixin respond($breakpoint) {

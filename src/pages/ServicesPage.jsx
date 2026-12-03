@@ -1,3 +1,4 @@
+// пошук, фільтри, сортування, пагінація
 import { useMemo, useState } from 'react';
 import { useLocation, useSearchParams } from 'react-router-dom';
 import { api } from '../api/api';

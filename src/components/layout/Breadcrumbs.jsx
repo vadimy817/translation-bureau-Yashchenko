@@ -1,3 +1,5 @@
+// Хлібні крихти. Будуються з адреси; для послуги показують її назву, для каталогу з 
+// категорією — назву категорії. На головній не показуються
 import { Link, useLocation } from 'react-router-dom';
 import { api } from '../../api/api';
 import { useFetch } from '../../hooks/useFetch';

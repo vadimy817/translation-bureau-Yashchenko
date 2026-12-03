@@ -1,3 +1,4 @@
+// Форма фільтрів каталогу: пошук, категорія, мова, ціна до, сортування, чекбокс «терміново», «Скинути».
 import { CATEGORIES, LANGUAGES, SORT_OPTIONS } from '../../constants';
 
 function ServiceFilters({ filters, onChange, onReset }) {

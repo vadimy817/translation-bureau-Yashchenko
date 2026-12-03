@@ -1,3 +1,4 @@
+// усі відгуки разом
 import { useMemo } from 'react';
 import { api } from '../api/api';
 import { STORAGE_KEYS } from '../constants';

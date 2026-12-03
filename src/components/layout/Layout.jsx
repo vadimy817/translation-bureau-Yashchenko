@@ -1,3 +1,4 @@
+// Головна рамка: розставляє шапку, ліве меню, хлібні крихти, контент і підвал. Також прокручує контент нагору при переході
 import { useEffect, useState } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
 import Header from './Header';

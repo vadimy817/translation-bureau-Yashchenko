@@ -1,3 +1,4 @@
+// Підвал: назва, контакти, кілька посилань, рік.
 import { Link } from 'react-router-dom';
 import { CONTACTS } from '../../constants';
 

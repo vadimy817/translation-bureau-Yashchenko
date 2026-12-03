@@ -1,3 +1,4 @@
+// середня оцінка, фільтр за послугою й оцінкою, сортування, пагінація, форма нового відгуку
 import { useMemo, useState } from 'react';
 import { api } from '../api/api';
 import { REVIEWS_PER_PAGE } from '../constants';

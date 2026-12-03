@@ -1,3 +1,4 @@
+// Картка відгуку: аватар, автор, дата, зірки, текст. На сторінці «Відгуки» додатково показує назву послуги
 import { Link } from 'react-router-dom';
 import StarRating from '../common/StarRating';
 import Avatar from '../common/Avatar';

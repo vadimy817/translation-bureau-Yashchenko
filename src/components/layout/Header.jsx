@@ -1,3 +1,4 @@
+// Шапка: логотип, головне меню, кнопка «Каталог», панель користувача і слайдер під ними. Пам'ятає, чи відкрите мобільне меню
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import MainMenu from './MainMenu';

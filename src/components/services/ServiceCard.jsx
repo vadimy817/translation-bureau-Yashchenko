@@ -1,3 +1,4 @@
+// Картка послуги: категорія, позначка «Є терміново», назва-посилання, опис, до 4 мов (решта як «+3»), ціна, термін, кнопка «Замовити»
 import { Link } from 'react-router-dom';
 import { CATEGORIES } from '../../constants';
 import { formatPrice, getLanguageName } from '../../utils/format';

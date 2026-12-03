@@ -1,3 +1,4 @@
+// Реєстрація: ім'я, email, пароль, повтор пароля, перевірка полів, кнопка Google
 import { useState } from 'react';
 import { Link, Navigate, useNavigate } from 'react-router-dom';
 import { useAuth } from '../hooks/useAuth';

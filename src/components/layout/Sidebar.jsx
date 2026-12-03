@@ -1,3 +1,5 @@
+// Ліве меню з sidebar.json. Рекурсивний SidebarItem малює вкладені рівні з відступом. 
+// Розгортання й згортання, підсвічування активного пункту. На телефоні — виїзна шторка
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { api } from '../../api/api';

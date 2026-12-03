@@ -1,3 +1,4 @@
+// Слайдер з 4 слайдів: автопрокрутка кожні 5 с, пауза при наведенні мишки, стрілки, крапки-перемикачі
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import SafeImage from '../common/SafeImage';

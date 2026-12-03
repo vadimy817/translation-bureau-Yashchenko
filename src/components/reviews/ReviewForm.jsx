@@ -1,3 +1,4 @@
+// Форма нового відгуку: вибір послуги (якщо треба), зірки, текст, перевірка. Неавторизованому пропонує увійти
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useAuth } from '../../hooks/useAuth';

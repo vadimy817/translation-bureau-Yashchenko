@@ -1,3 +1,4 @@
+// Галерея 300×300 з gallery.json. Клік відкриває Lightbox з переходом стрілками
 import { useCallback, useState } from 'react';
 import { api } from '../api/api';
 import { useFetch } from '../hooks/useFetch';

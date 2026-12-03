@@ -1,3 +1,4 @@
+// допоміжні функціЇ для перетворення даних у зручний винляд вигляд
 import { LANGUAGES } from '../constants';
 
 export function formatPrice(value) {

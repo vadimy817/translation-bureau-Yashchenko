@@ -1,3 +1,4 @@
+// карта сайту в коді. Файл визначає, яку сторінку показати для кожної адреси
 import { Route, Routes } from 'react-router-dom';
 import Layout from './components/layout/Layout';
 import HomePage from './pages/HomePage';

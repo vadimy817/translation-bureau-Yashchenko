@@ -1,3 +1,4 @@
+// історія, фото офісу, переваги, документи. Дані прямо в файлі, без JSON
 import { Link } from 'react-router-dom';
 import SafeImage from '../components/common/SafeImage';
 import ShareButtons from '../components/common/ShareButtons';

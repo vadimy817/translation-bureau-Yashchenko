@@ -1,3 +1,4 @@
+// Сторінка 404 з кнопкою «На головну»
 import { Link } from 'react-router-dom';
 
 function NotFoundPage() {

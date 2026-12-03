@@ -1,3 +1,4 @@
+// Права частина шапки: кнопка «Увійти» або аватар, ім'я і «Вийти», якщо користувач увійшов
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../../hooks/useAuth';
 import Avatar from '../common/Avatar';

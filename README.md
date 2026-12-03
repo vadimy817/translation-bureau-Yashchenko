@@ -47,7 +47,7 @@ src/styles/           SCSS
 | Контент тягнеться на весь простір, прокручується тільки він | `_layout.scss` (flex, `overflow` у `.content`) |
 | Без горизонтального скролу, адаптивність | медіазапити в SCSS, бургер-меню, ліве меню-шторка |
 | Галерея 300×300, оригінали різного розміру | `GalleryPage.jsx`, `object-fit: cover`, `gallery.json` |
-| Клієнтська пагінація (≤10 елементів) | `usePagination.js`, `Pagination.jsx` — послуги (9), відгуки (6) |
+| Клієнтська пагінація (≤10 елементів) | `usePagination.js`, `Pagination.jsx` — послуги (8), відгуки (6) |
 | Сортування та фільтрація | `ServicesPage.jsx`, `ReviewsPage.jsx`, `utils/services.js` |
 | Пошук | поле пошуку в каталозі (з затримкою `useDebounce`) |
 | Карта на сторінці «Контакти» | `ContactsPage.jsx` (OpenStreetMap) |

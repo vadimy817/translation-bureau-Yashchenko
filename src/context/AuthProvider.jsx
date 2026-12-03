@@ -1,10 +1,10 @@
+// зберігає поточного користувача, містить функції реєстрації, входу та виходу
 import { useState } from 'react';
 import { AuthContext } from './AuthContext';
 import { STORAGE_KEYS } from '../constants';
 import { readStorage, writeStorage, removeStorage } from '../utils/storage';
 
 // Бекенду немає, тому користувачі зберігаються в localStorage браузера.
-// Пароль у відкритому вигляді — лише для навчального прикладу.
 
 function toPublicUser(user) {
   return { name: user.name, email: user.email, avatar: user.avatar || null, provider: user.provider };

@@ -1,3 +1,4 @@
+// Особистий кабінет: дані користувача і таблиця замовлень зі статусами й кнопкою «Скасувати». Неавторизованого перекидає на вхід
 import { Link, Navigate } from 'react-router-dom';
 import { STORAGE_KEYS } from '../constants';
 import { useAuth } from '../hooks/useAuth';

@@ -1,3 +1,4 @@
+// Кнопки «Назад», номери сторінок, «Далі».
 import { scrollContentToTop } from '../../utils/scroll';
 
 function Pagination({ page, totalPages, onChange }) {

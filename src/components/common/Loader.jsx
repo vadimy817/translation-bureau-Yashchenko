@@ -1,3 +1,4 @@
+// Крутилка завантаження.
 function Loader({ small = false, text = 'Завантаження...' }) {
   return (
     <div className={`loader ${small ? 'loader--small' : ''}`} role="status">

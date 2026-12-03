@@ -1,3 +1,5 @@
+// Фото на весь екран поверх сайту: стрілки, закриття, керування клавішами Esc/←/→, 
+// підпис з реальним розміром фото
 import { useEffect } from 'react';
 import SafeImage from './SafeImage';
 

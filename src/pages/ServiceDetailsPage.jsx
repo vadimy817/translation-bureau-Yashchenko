@@ -1,3 +1,4 @@
+// Одна послуга: опис, що входить, мови, ціна, кнопка «Замовити», середній рейтинг, відгуки, форма відгуку. Якщо id не існує — «Послугу не знайдено»
 import { Link, useParams } from 'react-router-dom';
 import { api } from '../api/api';
 import { CATEGORIES, URGENT_COEFFICIENT } from '../constants';

@@ -1,3 +1,4 @@
+// аватар з ініціалами, посада, мови, досвід
 import { api } from '../api/api';
 import { useFetch } from '../hooks/useFetch';
 import { getLanguageName } from '../utils/format';

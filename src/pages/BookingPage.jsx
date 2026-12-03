@@ -1,3 +1,4 @@
+// Онлайн-замовлення: форма, розрахунок вартості «на льоту», перевірка полів, збереження в localStorage, екран «Замовлення прийнято». Тільки для авторизованих
 import { useState } from 'react';
 import { Link, useLocation, useSearchParams } from 'react-router-dom';
 import { api } from '../api/api';

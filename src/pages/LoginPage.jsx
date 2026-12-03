@@ -1,3 +1,4 @@
+// Вхід через email і пароль або через Google. Якщо вже увійшов, перекидає в кабінет
 import { useState } from 'react';
 import { Link, Navigate, useNavigate } from 'react-router-dom';
 import { useAuth } from '../hooks/useAuth';

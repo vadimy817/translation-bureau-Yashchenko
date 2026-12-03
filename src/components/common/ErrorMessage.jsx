@@ -1,3 +1,4 @@
+// Червоний блок з текстом помилки і кнопкою «Спробувати ще раз»
 function ErrorMessage({ message, onRetry = () => window.location.reload() }) {
   return (
     <div className="error-message" role="alert">

@@ -1,3 +1,5 @@
+// Підключає скрипт Google, малює кнопку входу, розбирає отриманий токен (ім'я, email, фото). 
+// Без ключа в .env не показується
 import { useEffect, useRef, useState } from 'react';
 
 // Client ID створюється в Google Cloud Console і задається у файлі .env

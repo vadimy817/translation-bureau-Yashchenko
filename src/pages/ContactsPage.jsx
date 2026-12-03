@@ -1,3 +1,4 @@
+// Адреса, телефон, графік, карта OpenStreetMap (<iframe>), форма «Написати нам» з перевіркою
 import { useState } from 'react';
 import { CONTACTS } from '../constants';
 import { isValidEmail } from '../utils/validation';
